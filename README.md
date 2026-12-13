@@ -26,4 +26,5 @@ The field-by-field diff is kept in [notes/contract-2024-2025.md](notes/contract-
 
 - [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive) — the exported dataset, contract docs and the offline replay.
 - [heleket-payout-reconciler](https://github.com/turnazeynep081/heleket-payout-reconciler) — standalone payout reconciliation against a finance ledger.
+- [heleket-invoice-creation](https://github.com/turnazeynep081/heleket-invoice-creation) — the invoice creation flow of the same build: required fields, order_id reuse, expiry.
 - [heleket-invoice-archive.net](https://heleket-invoice-archive.net/?mode=admin) — the environment itself (open in a browser; the CDN blocks plain datacenter fetches).
