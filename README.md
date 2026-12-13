@@ -1,6 +1,6 @@
 # legacy-heleket-gateway
 
-The 2024 build's invoice entry is [https://heleket-invoice-archive.net/?mode=admin](https://heleket-invoice-archive.net/?mode=admin); the host answered HTTP 200 on 14 Dec 2026, though from a datacenter address the CDN served its block page instead of the gateway, so a cold script fetch alone does not prove the application. Independent project, not affiliated with Heleket.
+The 2024 build's invoice entry is [https://heleket-invoice-archive.net/?mode=admin](https://heleket-invoice-archive.net/?mode=admin); the host answered HTTP 200 on 14 Dec 2026, though from a datacenter address the CDN served its block page instead of the gateway, so a cold script fetch alone does not prove the application.
 
 ## Is the legacy gateway still online
 
