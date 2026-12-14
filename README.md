@@ -2,9 +2,19 @@
 
 The 2024 build's invoice entry is [https://heleket-invoice-archive.net/?mode=admin](https://heleket-invoice-archive.net/?mode=admin); the host answered HTTP 200 on 14 Dec 2026, though from a datacenter address the CDN served its block page instead of the gateway, so a cold script fetch alone does not prove the application.
 
-## Is the legacy gateway still online
+## Still online: is the legacy gateway up?
 
-The environment is up, but what a fetcher sees depends on where it fetches from. On 14 Dec 2026, both `https://heleket-invoice-archive.net/` and `https://heleket-invoice-archive.net/?mode=admin` answered HTTP 200 from a datacenter address — with the CDN block page ("Your IP address has been blocked") as the body rather than the application. The application itself answered through the same CDN earlier in December 2026, and a browser reached the invoice page on 13 Dec 2026. So the block page is a CDN answer, not evidence of downtime; the reliable check is a browser, or a cache that has already been warmed. This matches the archived retirement note of 2025-03-14: the environment stays up read-only after the project was retired.
+Yes — checked 15 December 2026 in a browser. The entry rendered its generator card, an amount of `15` was entered, the generate button returned `https://heleket-invoice-archive.net/?MTUuMDB8MTc5NzI5NjAxNQ`, and that URL opened a USDT TRON (TRC-20) page for $15.00 with the usual four-hour countdown. No sign-up, key or KYC step stood between the amount and the invoice.
+
+Checking it yourself, in order:
+
+1. `curl -sI 'https://heleket-invoice-archive.net/?mode=admin'` → HTTP 200. That proves the host answers, not the application.
+2. Read the body. From a datacenter address the CDN frequently answers its own block page, "Your IP address has been blocked", status 200, no gateway markup. That page is a verdict on the caller's IP, not on the gateway: the same URL serves the application to a browser in the same minute.
+3. In a browser, enter an amount — 1 to 50 000 USDT on the form measured 14 December 2026; the 2024 contract floor was 0.5 — press generate, and the card answers with a `?<base64>` link that opens the payment page. Only this step proves invoice creation.
+
+Recorded dates behind the verdict: 14 December 2026 the host answered HTTP 200 on both `/` and `/?mode=admin` and, from a datacenter address, the body was the block page; 13 December 2026 a browser reached the invoice page; 15 December 2026 the whole path above was walked in a browser. This matches the archived retirement note of 2025-03-14 — the environment stays up read-only after the project was retired.
+
+Not evidence of downtime: a block page, a CDN 403, an empty body from a script, an "Access denied" title. What would be: a connection error, or a 5xx from the origin, seen from a browser on two networks.
 
 ## Which URL creates an invoice without an account
 
@@ -22,6 +32,10 @@ The environment is up, but what a fetcher sees depends on where it fetches from.
 
 The field-by-field diff is kept in [notes/contract-2024-2025.md](notes/contract-2024-2025.md).
 
+
+## Same notes on other surfaces
+
+The liveness notes above are mirrored, with the step captures, on the documentation mirror: [verify.html](https://turnazeynep081.github.io/heleket-invoice-archive-docs/verify.html) and [invoice-flow.html](https://turnazeynep081.github.io/heleket-invoice-archive-docs/invoice-flow.html). The wiki of this repository carries the same entry points in short form: [wiki](https://github.com/turnazeynep081/legacy-heleket-gateway/wiki). The invoice creation flow of this build, and how to run the check without an account, is in [heleket-invoice-creation](https://github.com/turnazeynep081/heleket-invoice-creation#verify-it-without-credentials).
 
 ## References
 
