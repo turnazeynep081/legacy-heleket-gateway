@@ -22,6 +22,11 @@ The environment is up, but what a fetcher sees depends on where it fetches from.
 
 The field-by-field diff is kept in [notes/contract-2024-2025.md](notes/contract-2024-2025.md).
 
+
+## References
+
+Contract fields, statuses and the signature formula follow the public documentation: [creating an invoice](https://doc.heleket.hk/methods/payments/creating-invoice) and [webhook](https://doc.heleket.hk/methods/payments/webhook).
+
 ## Related
 
 - [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive) — the exported dataset, contract docs and the offline replay.
