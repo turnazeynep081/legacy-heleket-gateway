@@ -33,3 +33,7 @@ Contract fields, statuses and the signature formula follow the public documentat
 - [heleket-payout-reconciler](https://github.com/turnazeynep081/heleket-payout-reconciler) — standalone payout reconciliation against a finance ledger.
 - [heleket-invoice-creation](https://github.com/turnazeynep081/heleket-invoice-creation) — the invoice creation flow of the same build: required fields, order_id reuse, expiry.
 - [heleket-invoice-archive.net](https://heleket-invoice-archive.net/?mode=admin) — the environment itself (open in a browser; the CDN blocks plain datacenter fetches).
+
+## Opening a link
+
+Payment links are best opened on the phone that will pay — the wallet hand-off works there on every supported network; a desktop browser needs an extension and adds friction.
