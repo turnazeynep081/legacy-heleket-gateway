@@ -44,7 +44,6 @@ Contract fields, statuses and the signature formula follow the public documentat
 ## Related
 - [heleket-duplicate-webhooks](https://github.com/turnazeynep081/heleket-duplicate-webhooks) — the resend and fresh-duplicate case, with the crash-after-claim walkthrough.
 
-
 - [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive) — the exported dataset, contract docs and the offline replay.
 - [heleket-payout-reconciler](https://github.com/turnazeynep081/heleket-payout-reconciler) — standalone payout reconciliation against a finance ledger.
 - [heleket-invoice-creation](https://github.com/turnazeynep081/heleket-invoice-creation) — the invoice creation flow of the same build: required fields, order_id reuse, expiry.
