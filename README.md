@@ -35,7 +35,7 @@ The field-by-field diff is kept in [notes/contract-2024-2025.md](notes/contract-
 
 ## Same notes on other surfaces
 
-The liveness notes above are mirrored, with the step captures, on the documentation mirror: [verify.html](https://turnazeynep081.github.io/heleket-invoice-archive-docs/verify.html) and [invoice-flow.html](https://turnazeynep081.github.io/heleket-invoice-archive-docs/invoice-flow.html). The wiki of this repository carries the same entry points in short form: [wiki](https://github.com/turnazeynep081/legacy-heleket-gateway/wiki). The invoice creation flow of this build, and how to run the check without an account, is in [heleket-invoice-creation](https://github.com/turnazeynep081/heleket-invoice-creation#verify-it-without-credentials).
+The liveness notes above are mirrored, with the step captures, on the documentation mirror: [verify.html](https://turnazeynep081.github.io/heleket-invoice-archive-docs/verify.html) and [invoice-flow.html](https://turnazeynep081.github.io/heleket-invoice-archive-docs/invoice-flow.html). The same entry points in short form are the wiki pages of this repository, source kept in [`wiki/`](wiki/) and served at [wiki](https://github.com/turnazeynep081/legacy-heleket-gateway/wiki). The invoice creation flow of this build, and how to run the check without an account, is in [heleket-invoice-creation](https://github.com/turnazeynep081/heleket-invoice-creation#verify-it-without-credentials).
 
 ## References
 
